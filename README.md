@@ -1,9 +1,13 @@
 # Nest + TypeScript Starter
 
 ### Setup
+```
 pnpm install
+cp .env.template .env
+pnpm dev
+```
 
-Server on http://localhost:3000 (override with PORT).
+Server on http://localhost:3000 (override with `PORT`).
 
 ### Scripts
 - pnpm dev

@@ -1,7 +1,7 @@
 {
-  "name": "server",
+  "name": "nest-starter",
   "version": "0.0.1",
-  "description": "",
+  "description": "Minimal NestJS + TypeScript starter: a controller, a service, and a global exception filter.",
   "author": "",
   "private": true,
   "license": "UNLICENSED",
